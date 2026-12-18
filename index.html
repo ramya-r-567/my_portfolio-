@@ -1,34 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>MY PORTFOLIO</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <link rel="stylesheet" href="style.css">
-        <footer class="navbar">
-        <nav>
-            <a href="#">RAMYA</a>
-            <a href="#">About</a>
-            <a href="#">Projects</a>
-            <a href="#">Contact</a>
-        </nav>
-        </footer>
-        <main class="hero">
-        <div class="hero-content">
-            <p>
-                Hi, I'm <span class="highlight">RAMYA</span>, a <span class="highlight">AI & Machine Learning Developer</span>
-            </p>
-            <p>
-                I build intelligent digital experiences by combining
-                technology, creativity and innovative thinking.
-            </p>
-
-            <div class="hero-buttons">
-                <button class="scroll-down" type="button" aria-label="Scroll down" title="Scroll down">
-                    &darr;
-                </button>
+        <header class="navbar">
+            <nav aria-label="Main navigation">
+                <a href="#home">RAMYA</a>
+                <a href="#aboutme">About Me</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>
+                    AI & MACHINE<br>
+                    LEARNING<br>
+                    ENTHUSIAST
+                </h1>
+                <p>
+                    I'm an AI & ML student passionate about<br>
+                    building intelligent solutions and transforming<br>
+                    ideas into real-world applications.
+                </p>
+                
             </div>
-        </div>
+            <div class="hero-buttons">
+                <a class="scroll-down" href="#aboutme" aria-label="Scroll down" title="Scroll down">
+                    &darr;
+                </a>
+            </div>
+            </section>
+            <section class="content-section about-section" id="aboutme">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <div class="about-copy">
+                        <p>
+                            I am a third-year B.E. Computer Science and Engineering student specializing in Artificial Intelligence 
+                            and Machine Learning at Sathyabama Institute of Science and Technology. With hands-on experience in 
+                            developing machine learning projects and AI-powered applications, I am passionate about exploring 
+                            emerging technologies and building intelligent solutions to solve real-world problems. I am eager 
+                            to expand my technical expertise, gain industry experience, and grow as an AI/ML professional.
+                        </p>
+                    </div>
+                    <div class="about-columns">
+                        <div>
+                            <h3>INTERESTS</h3>
+                            <ul>
+                                <li>Artificial Intelligence</li>
+                                <li>Machine Learning</li>
+                                <li>Deep Learning</li>
+                                <li>Web Development</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>EXPERIENCE</h3>
+                            <ul>
+                                <li>Machine-learning projects</li>
+                                <li>AI-based applications</li>
+                                <li>Handling IoT Sensors</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>GOALS</h3>
+                            <ul>
+                                <li>Grow as an AI/ML professional</li>
+                                <li>Build real-world solutions</li>
+                                <li>Keep learning and creating</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <a class="scroll-down" href="#projects" aria-label="Scroll to projects" title="Scroll to projects">
+                    &darr;
+                </a>
+            </section>
+            <section class="content-section" id="projects">
+                <h2>My Projects</h2>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <h3>Project 01</h3>
+                        <h4>MedBot AI</h4>
+                        <p>Built an AI-powered symptom checker that analyzes user
+                            selected symptoms and predicts possible health conditions.
+                            Developed a multilingual Streamlit interface with translation
+                            support and model-based predictions.</p>
+                    </article>
+                    <article class="project-card">
+                        <h3>Project 02</h3>
+                        <h4>Credit Card Fraud Detection | Machine Learning Intern(Remote), UptricksPvt Ltd</h4>
+                        <a href="https://drive.google.com/drive/folders/1VB87Ok1BT8rwxGdk9484oVO85KtwFT2J?usp=drive_link"
+                        target = "_blank"
+                        rel = "noopener noreferrer">View Certificate</a>
+
+                        <p>Developed a machine learning-based system to identify
+                            potentially fraudulent credit card transactions through data
+                            preprocessing, analysis, model training, and evaluation. Built a
+                            Streamlit interface to provide real-time fraud prediction based
+                            on transaction details.</p>
+                    </article>
+                    <article class="project-card">
+                        <h3>Project 03</h3>
+                        <h4>Research Paper</h4>
+                        <p>Developed a Streamlit-based NLP application that processes
+                            lengthy research papers and generates concise summaries.
+                            Designed the application to help users quickly understand
+                            key information from academic documents.</p>
+                    </article>
+                    <article class="project-card">
+                        <h3>Project 04</h3>
+                        <h4>Smart LPG</h4>
+                        <p>Built an IoT-based LPG leakage detection and alert system
+                            using ESP32, MQ-2 gas sensor, relay, buzzer, and LCD.
+                            Implemented real-time monitoring and automated safety
+                            response functionality using Blynk.</p>
+                    </article>
+                </div>
+                <a class="scroll-down" href="#contact" aria-label="Scroll to contact" title="Scroll to contact">
+                    &darr;
+                </a>
+            </section>
+            <section class="content-section" id="contact">
+                <h2>Contact</h2>
+                <address class="contact-details">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <a href="mailto:ramyaravisankar51006@gmail.com">ramyaravisankar51006@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3>LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/ramya-r-155325327" target="_blank" rel="noopener noreferrer">
+                            www.linkedin.com/in/ramya-r-155325327
+                        </a>
+                    </div>
+                    <div class="contact-item">
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/ramya-r-567" target="_blank" rel="noopener noreferrer">
+                            github.com/ramya-r-567
+                        </a>
+                    </div>
+                </address>
+                <a class="scroll-down" href="#home" aria-label="Return to home" title="Return to home">
+                    &uarr;
+                </a>
+            </section>
         </main>
     </body>
 </html>
