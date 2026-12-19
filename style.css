@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -11,15 +11,15 @@ html {
     scroll-behavior: smooth;
 }
 body {
-    background-color: rgb(92, 15, 15);
+    background-color: var(--burgundy);
 }
 .navbar {
     position: fixed;
-    width: 36.2%;
     left: 50%;
     bottom: 4.5%;
-    transform: translateX(-50%);
     z-index: 1000;
+    width: 36.2%;
+    transform: translateX(-50%);
 }
 .navbar nav {
     display: flex;
@@ -56,25 +56,22 @@ body {
     width: 55%;
 }
 .hero-content h1 {
+    margin: 0;
+    color: white;
     font-family: 'Inter', sans-serif;
     font-size: 88px;
     font-weight: 500;
-    color: white;
     line-height: 1.02;
-    margin: 0;
     letter-spacing: -3px;
 }
 .hero-content p {
-    color: white;
-    text-align: left;
-    font-size: 30px;
-    font-family: 'Inter', sans-serif;
-    margin-top: 35px;
     max-width: 650px;
-    line-height: 1.5;
-}
-.hero-buttons {
+    margin-top: 35px;
     color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 30px;
+    line-height: 1.5;
+    text-align: left;
 }
 .scroll-down {
     position: absolute;
@@ -82,14 +79,13 @@ body {
     left: 13%;
     width: 48px;
     height: 48px;
-
-    border: 1px solid white;
-    color: white;
-    background-color: transparent;
-    border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 50%;
+    color: white;
     text-decoration: none;
 }
 .scroll-down:hover {
@@ -98,7 +94,7 @@ body {
 }
 a {
     color: white;
-    font-family: 'Inter';
+    font-family: 'Inter', sans-serif;
 }
 .content-section {
     position: relative;
@@ -133,9 +129,9 @@ main > section:nth-of-type(even) {
     text-align: justify;
 }
 .contact-details {
+    width: 100%;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    width: 100%;
     font-style: normal;
 }
 .contact-item {
@@ -162,9 +158,9 @@ main > section:nth-of-type(even) {
     overflow-wrap: anywhere;
 }
 .project-grid {
+    width: 100%;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 100%;
     border-top: 1px solid rgba(255, 255, 255, 0.45);
     border-left: 1px solid rgba(255, 255, 255, 0.45);
 }
@@ -231,72 +227,4 @@ main > section:nth-of-type(even) {
 .about-columns li {
     font-family: 'Inter', sans-serif;
     font-size: 18px;
-}
-@media (max-width: 700px) {
-    .about-section {
-        padding: 80px 24px 144px;
-    }
-
-    .hero-content h1 {
-        font-size: 55px;
-    }
-
-    .content-section h2 {
-        font-size: 40px;
-    }
-
-    .project-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .contact-details {
-        grid-template-columns: 1fr;
-    }
-
-    .contact-item,
-    .contact-item:first-child,
-    .contact-item:last-child {
-        padding: 18px 0;
-        border-right: 0;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.45);
-    }
-
-    .contact-item:last-child {
-        border-bottom: 0;
-    }
-
-    .project-card {
-        min-height: 0;
-        padding: 24px;
-    }
-
-    .project-card h4 {
-        font-size: 22px;
-    }
-
-    .about-section h2 {
-        font-size: 48px;
-    }
-
-    .about-content {
-        gap: 48px;
-        margin: 32px 0 0;
-    }
-
-    .about-columns {
-        grid-template-columns: 100%;
-        gap: 32px;
-    }
-}
-
-@media (min-width: 1600px) {
-    .hero-content h1 {
-        font-size: 120px;
-    }
-}
-
-@media (min-width: 701px) and (max-width: 1000px) {
-    .hero-content h1 {
-        font-size: 68px;
-    }
 }
